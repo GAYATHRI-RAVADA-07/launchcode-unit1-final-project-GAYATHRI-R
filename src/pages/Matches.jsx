@@ -15,7 +15,7 @@ function Matches() {
   function handleCreateMatchForm(newMatch) {
     setMatches((currentMatches) => [...currentMatches, newMatch]);
   }
-  const today = new Date().toISOString().split("T")[0];
+  const today = new Date().toLocaleDateString("en-CA");
 
   // Show only future matches that match the search and selected skill level
   const filteredMatches = matches.filter((game) => {
